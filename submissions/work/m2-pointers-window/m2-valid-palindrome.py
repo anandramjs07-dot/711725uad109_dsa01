@@ -15,6 +15,7 @@ def is_palindrome(s):
 
     return True
 
+
 print(is_palindrome("A man, a plan, a canal: Panama"))
 print(is_palindrome("race a car"))
 print(is_palindrome(" "))
